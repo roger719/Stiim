@@ -1,0 +1,19 @@
+{
+  "name": "Stiim",
+  "author": "Stiim",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": [
+      "ui",
+      "launcher",
+      "stiim",
+      "library",
+      "home",
+      "grid",
+      "steamgriddb"
+    ],
+    "description": "Custom paginated Bento Home & Library launcher for SteamOS Big Picture with resizable tiles, folders, widgets, background music, and SteamGridDB integration.",
+    "image": ""
+  }
+}
